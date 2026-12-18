@@ -1,0 +1,4 @@
+:HL["/district-ready/_next/static/chunks/1o0zugn1wyd6y.css","style"]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":"/_not-found","h":96,"c":"$Q2"}]]
+0:{"b":"M73HU89PJYUZxg1M_SQDW","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
